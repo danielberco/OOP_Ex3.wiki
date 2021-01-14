@@ -37,6 +37,16 @@ get_node | Returns the node  | O(1)
 Method | Description | Complexity                  
 ------------ | -------------|----------                     
 __init__()              |Intiliaize the DiGraph class to the GraphAlgo to use all of the class methods| O(1)
+get_graph| Returns the graph that is DiGraph implemetns | O(1)
+load_from_json | Loads a DiGraph by usig json file format | O(V+E)
+save_to_json | Saves a DiGraph to a json file format | O(V+E)
+change_key_to_int | Adjusting the graph in to a dictoniary | O(V)
+shortest_path | Returns the shortest path between two connected nodes | O(V+E)
+connected_component | Returns a list of the SCC with a given vertex | O(V*(V+E))
+connected_components | Returns a list of all the lists thats contains SCC with a given graph |O(V*(V+E))
+plot_graph | Ploting the graph by using MatPlot | O(V+E)
+Dijkstra | A function that implements Dijkstra algorithem to find the shortest path | O(V+E)
+Kosaraju | A function that implements Kosaraju algorithem |  O(V*(V+E))
 
 
 
